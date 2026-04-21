@@ -1,6 +1,6 @@
 # ngx-admin [<img src="https://i.imgur.com/oMcxwZ0.png" alt="Eva Design System" height="20px" />](https://hubs.ly/H0n4ZDy0) [![Build Status](https://travis-ci.org/akveo/ngx-admin.svg?branch=master)](https://travis-ci.org/akveo/ngx-admin)
 
-[Who uses ngx-admin?](https://github.com/akveo/ngx-admin/issues/1645)| [Documentation](https://hubs.ly/H0n4Sfq0) | [Installation Guidelines](https://hubs.ly/H0n4Svc0)
+[Who uses ngx-admin?](https://github.com/useratnns/ngx-admin/issues/1645)| [Documentation](https://hubs.ly/H0n4Sfq0) | [Installation Guidelines](https://hubs.ly/H0n4Svc0)
 
 # New! Material theme for ngx-admin
 
@@ -18,7 +18,7 @@ Get material ngx-admin integrated with backend technology of your choice. [Check
 
 ### To use material theme checkout `feat/material-theme` branch
 
-# Admin template based on Angular 10+ and <a href="https://github.com/akveo/nebular">Nebular</a>
+# Admin template based on Angular 10+ and <a href="https://github.com/useratnns/nebular">Nebular</a>
 <a target="_blank" href="https://hubs.ly/H0n4Sw20"><img src="https://i.imgur.com/mFdqvgG.png"/></a>
 
 ### Backend Integration Bundles
@@ -63,10 +63,10 @@ Easy way to integrate ngx-admin with any backend (PHP, .Net, .Net Core, Java etc
 <a target="_blank" href="https://hubs.ly/H0n4Tk70">Live Demo</a>
 
 ## Documentation
-This template is using [Nebular](https://github.com/akveo/nebular) modules set, [here you can find documentation and other useful articles](https://hubs.ly/H0n4ZPt0).
+This template is using [Nebular](https://github.com/useratnns/nebular) modules set, [here you can find documentation and other useful articles](https://hubs.ly/H0n4ZPt0).
 
 ### Empty starter kit
-Don't need all the pages and modules and just looking for an empty starter kit for your next project? Check out our [starter-kit branch](https://github.com/akveo/ngx-admin/tree/starter-kit).
+Don't need all the pages and modules and just looking for an empty starter kit for your next project? Check out our [starter-kit branch](https://github.com/useratnns/ngx-admin/tree/starter-kit).
 
 ## BrowserStack
 This project runs its tests on multiple desktop and mobile browsers using [BrowserStack](http://www.browserstack.com).
@@ -75,8 +75,8 @@ This project runs its tests on multiple desktop and mobile browsers using [Brows
 
 ## More from Akveo
 
-- [Eva Icons](https://github.com/akveo/eva-icons) - 480+ beautiful Open Source icons
-- [Nebular](https://github.com/akveo/nebular) - Angular Components, Auth and Security
+- [Eva Icons](https://github.com/useratnns/eva-icons) - 480+ beautiful Open Source icons
+- [Nebular](https://github.com/useratnns/nebular) - Angular Components, Auth and Security
 
 ### How can I support developers?
 - Star our GitHub repo :star:
